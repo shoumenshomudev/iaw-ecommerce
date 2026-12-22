@@ -30,8 +30,10 @@ const NavBar = () => {
             </li>
           </ul>
         </div>
-        <div className="">
+        <div className="relative cursor-pointer ">
           <FaCartShopping className="text-[#2D2D2D]" size={"30"} />
+
+          <div className="bg-[#68D585] w-5 h-5 rounded-full font-bold text-white text-xs flex justify-center items-center absolute -top-2 -right-2">2</div>
         </div>
       </nav>
     </header>

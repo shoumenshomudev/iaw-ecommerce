@@ -8,8 +8,8 @@ const RootLayout = () => {
     <div>
 
       <NavBar/>
-      {/* <Outlet/>
-      <Footer/> */}
+       <Outlet/>
+      {/* <Footer/>  */}
 
     </div>
   )
