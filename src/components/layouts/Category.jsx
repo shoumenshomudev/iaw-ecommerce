@@ -12,10 +12,10 @@ import gach from "../../assets/gach.png"
 const Category = () => {
 
     
-  return (
-    <section className="mb-50 ">
+  return ( 
+    <section className="mb-29.25 ">
       <Container>
-        <div className="flex flex-row gap-7.5 absolute -bottom-180 z-10">
+        <div className="flex flex-row gap-7.5 relative -mt-25">
           <div className="flex flex-col gap-7.5">
             <div className="pt-8.25 pb-13 bg-[#F4F7FA] w-87.5 rounded-lg">
               <div className="ml-10.75 mb-12">

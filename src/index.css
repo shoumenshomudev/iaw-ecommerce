@@ -6,4 +6,6 @@
 
 @theme {
   --font-man: "Manrope", sans-serif;
+   --color-primary: #161C2D;
+   --color-secendary: #fff;
 }
