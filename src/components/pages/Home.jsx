@@ -4,6 +4,7 @@ import Category from '../layouts/Category'
 import Products from '../layouts/Products'
 import Product from '../common/Product'
 import Add from '../layouts/Add'
+import Review from '../layouts/Review'
 
 const Home = () => {
   return (
@@ -13,6 +14,7 @@ const Home = () => {
     <Category/>
     <Products/>
     <Add/>
+    <Review/>
    
     </>
   )
